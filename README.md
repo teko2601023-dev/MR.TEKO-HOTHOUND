@@ -5,7 +5,7 @@ Projeto experimental inspirado no [`Hot-Hound`], com foco em melhoria de execuç
 
 ## Estado e desempenho
 
-  AlhoPoro está funcionando em **Windows 11 Pro for Workstations** e foi testado em uma configuração **I5 14600KF - RTX 6060TI 8gb - 32gb RAM DDR5 o desempenho apresentado é de **25 a 40 FPS**, com os gráficos ajustados para priorizar estabilidade.
+  AlhoPoro está funcionando em **Windows 11 Pro for Workstations** e foi testado em uma configuração **I5 14600KF - RTX 5060TI 8gb - 32gb RAM DDR5 o desempenho apresentado é de **25 a 40 FPS**, com os gráficos ajustados para priorizar estabilidade.
 
 > **Transparência:** esses números e especificações são relatos do responsável pelo DEV que aprimorou e ajustou o projeto, não foram verificados de forma independente neste repositório. O resultado depende da GPU, memória disponível, resolução, configurações gráficas, drivers, temperatura e versão do jogo. A configuração completa do teste e evidências reproduzíveis ainda precisam ser documentadas. Não interprete esses valores como garantia de desempenho em outros equipamentos.
 
